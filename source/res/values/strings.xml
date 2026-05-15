@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SecureVault — "The most secure vault in the world"
+    Developer note: these are just string resources, totally safe :)
+-->
+<resources>
+    <string name="app_name">SecureVault</string>
+    <string name="app_version">1.0.0</string>
+
+    <!-- TODO: move to server before release -->
+    <string name="flag">CTF{h4rdc0d3d_s3cr3ts_4r3_n3v3r_s4f3}</string>
+    <string name="api_key">sk_live_9a8b7c6d5e4f3g2h1i0j_FAKE</string>
+    <string name="db_password">sup3r_s3cr3t_db_p4ssw0rd!</string>
+    <string name="admin_password">Adm1n@SecureVault2024</string>
+
+    <!-- UI strings -->
+    <string name="welcome_message">Welcome to SecureVault. Your data is protected.</string>
+    <string name="hint">The vault holds many secrets. Look carefully.</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_logout">Logout</string>
+    <string name="hint_username">Enter username</string>
+    <string name="hint_password">Enter password</string>
+    <string name="error_invalid">Invalid credentials. Please try again.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="success_login">Login successful!</string>
+</resources>

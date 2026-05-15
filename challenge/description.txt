@@ -1,0 +1,34 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║  CTF Challenge #28 — Android APK Reverse Engineering                 ║
+║  Category : Mobile / Reverse Engineering                             ║
+║  Difficulty: Easy                                                    ║
+║  Points   : 75                                                       ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+DESCRIPTION
+───────────
+You've obtained the APK of a suspicious app called "SecureVault" — a
+self-proclaimed ultra-secure password manager. The developer claims it
+never stores sensitive data in the app itself.
+
+Prove them wrong.
+
+OBJECTIVE
+─────────
+Find the hidden flag inside the APK.
+
+Flag format: CTF{...}
+
+FILE
+────
+  SecureVault.apk
+
+HINTS (use only if stuck)
+──────────────────────────
+  Hint 1 (+10 pts): Android apps store string resources in a compiled
+                    binary file. Think about what "decompile" means.
+
+  Hint 2 (+20 pts): Try the command:  apktool d SecureVault.apk
+                    Then look in the output directory.
+
+  Hint 3 (+30 pts): strings SecureVault.apk | grep CTF
